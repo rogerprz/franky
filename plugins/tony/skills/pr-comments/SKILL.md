@@ -96,11 +96,11 @@ in one pass.`
 10. **Re-request review in Studio repos.** After the replies are
     posted, if the repo is `studio`, `studio2`, `studio-proto` or `studio3` and a
     review has state `CHANGES_REQUESTED` (blocking), remove and then
-    re-add the `claude-review-deep` and `code-review-deep` labels so the
+    re-add the `claude-review` and `code-review` labels so the
     review bots run again:
     ```bash
-    gh pr edit {number} --remove-label claude-review-deep,code-review-deep
-    gh pr edit {number} --add-label claude-review-deep,code-review-deep
+    gh pr edit {number} --remove-label claude-review,code-review
+    gh pr edit {number} --add-label claude-review,code-review
     ```
     Skip this in other repos and when no blocking review exists.
 
